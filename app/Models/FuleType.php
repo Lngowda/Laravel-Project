@@ -25,6 +25,7 @@ class FuleType extends Model
 
         public function user(): HasOne
         {
+            
             return $this->hasOne(User::class, foreignKey:'id');
         }
 
