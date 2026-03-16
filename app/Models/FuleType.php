@@ -17,6 +17,7 @@ class FuleType extends Model
 
     //change the primary key number to string
         // protected $keyType = 'string';
+        //aadded the
 
         public $timestamps = false;
 
