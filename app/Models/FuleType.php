@@ -17,7 +17,7 @@ class FuleType extends Model
 
     //change the primary key number to string
         // protected $keyType = 'string';
-        //aadded the
+        //first branch qoute
 
         public $timestamps = false;
 
