@@ -8,4 +8,6 @@ class Test extends Controller
 {
     //added
     //second
+
+    //test remote
 }
